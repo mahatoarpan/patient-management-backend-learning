@@ -1,0 +1,25 @@
+info:
+  name: create patient
+  type: http
+  seq: 4
+
+http:
+  method: POST
+  url: http://localhost:8080/api/patients
+  body:
+    type: json
+    data: |-
+      {
+        "name": "Aron Mathews",
+        "email": "aron.mathews1@gmail.com",
+        "address": "timbak",
+        "dateOfBirth": "1999-08-10",
+        "registrationDate": "2026-01-12"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
